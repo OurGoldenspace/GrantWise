@@ -1,0 +1,122 @@
+[
+  {
+    "program_name": "ACOA Business Development Program (BDP)",
+    "province": "ALL",
+    "funder": "Atlantic Canada Opportunities Agency (ACOA)",
+    "category": "contribution",
+    "source_url": "https://www.canada.ca/en/atlantic-canada-opportunities/services/business-development-program.html",
+    "chunk_count": 2
+  },
+  {
+    "program_name": "ACOA Programs and Initiatives Overview",
+    "province": "ALL",
+    "funder": "Atlantic Canada Opportunities Agency (ACOA)",
+    "category": "contribution",
+    "source_url": "https://www.canada.ca/en/atlantic-canada-opportunities/services/programs.html",
+    "chunk_count": 3
+  },
+  {
+    "program_name": "ACOA Regional Defence Investment Initiative (RDII)",
+    "province": "ALL",
+    "funder": "Atlantic Canada Opportunities Agency (ACOA)",
+    "category": "contribution",
+    "source_url": "https://www.canada.ca/en/atlantic-canada-opportunities/services/regional-defence-investment-initiative.html",
+    "chunk_count": 2
+  },
+  {
+    "program_name": "ACOA Transfer Payment Programs \u2014 BDP and REGI Details",
+    "province": "ALL",
+    "funder": "Atlantic Canada Opportunities Agency (ACOA)",
+    "category": "contribution",
+    "source_url": "https://www.canada.ca/en/atlantic-canada-opportunities/corporate/transparency/2024-25-departmental-plan/transfer-payment-programs.html",
+    "chunk_count": 9
+  },
+  {
+    "program_name": "BDC Small Business Loan",
+    "province": "ALL",
+    "funder": "Business Development Bank of Canada (BDC)",
+    "category": "loan",
+    "source_url": "https://www.bdc.ca/en/financing/business-loans/small-business-loan",
+    "chunk_count": 3
+  },
+  {
+    "program_name": "BDC Financing Programs Overview",
+    "province": "ALL",
+    "funder": "Business Development Bank of Canada (BDC)",
+    "category": "loan",
+    "source_url": "https://www.bdc.ca/en/financing",
+    "chunk_count": 3
+  },
+  {
+    "program_name": "ACOA Funding Programs Comprehensive Overview",
+    "province": "ALL",
+    "funder": "Atlantic Canada Opportunities Agency (ACOA)",
+    "category": "contribution",
+    "source_url": "https://hellodarwin.com/business-aid/organizations/atlantic-canada-opportunities-agency",
+    "chunk_count": 5
+  },
+  {
+    "program_name": "ACOA Grants \u2014 Atlantic Canada Business Grants Guide",
+    "province": "ALL",
+    "funder": "Atlantic Canada Opportunities Agency (ACOA)",
+    "category": "grant",
+    "source_url": "https://atlanticcanadabusinessgrants.com/atlantic-canada/acoa-grants/",
+    "chunk_count": 2
+  },
+  {
+    "program_name": "Atlantic Canada Government Funding Directory",
+    "province": "ALL",
+    "funder": "Various Atlantic Canada Funders",
+    "category": "grant",
+    "source_url": "https://funding.ryan.com/government-funding-regions/atlantic/",
+    "chunk_count": 12
+  },
+  {
+    "program_name": "Atlantic Canada Small Business Grants Overview 2026",
+    "province": "ALL",
+    "funder": "Various Atlantic Canada Funders",
+    "category": "grant",
+    "source_url": "https://hellodarwin.com/business-aid/grants-and-funding/small-businesses/atlantic",
+    "chunk_count": 10
+  },
+  {
+    "program_name": "New Brunswick Business Grants Overview 2025",
+    "province": "NB",
+    "funder": "Various NB Funders",
+    "category": "grant",
+    "source_url": "https://atlanticcanadabusinessgrants.com/new-brunswick-business-grants/",
+    "chunk_count": 20
+  },
+  {
+    "program_name": "Invest Nova Scotia Funding FAQ",
+    "province": "NS",
+    "funder": "Nova Scotia Business Inc. (NSBI) / Invest Nova Scotia",
+    "category": "contribution",
+    "source_url": "https://investnovascotia.ca/funding/faq",
+    "chunk_count": 2
+  },
+  {
+    "program_name": "Nova Scotia Business Grants Overview 2025",
+    "province": "NS",
+    "funder": "Various NS Funders",
+    "category": "grant",
+    "source_url": "https://atlanticcanadabusinessgrants.com/nova-scotia-business-grants/",
+    "chunk_count": 21
+  },
+  {
+    "program_name": "PEI Business Financing Programs",
+    "province": "PEI",
+    "funder": "Government of Prince Edward Island",
+    "category": "loan",
+    "source_url": "https://www.princeedwardisland.ca/en/topic/business-financing",
+    "chunk_count": 2
+  },
+  {
+    "program_name": "Genesis Centre Startup Programs \u2014 Newfoundland",
+    "province": "NL",
+    "funder": "Genesis Centre",
+    "category": "advisory",
+    "source_url": "https://genesiscentre.ca/programs/",
+    "chunk_count": 1
+  }
+]
